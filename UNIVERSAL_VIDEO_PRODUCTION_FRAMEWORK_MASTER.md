@@ -101,6 +101,53 @@ The framework does not require mastery of every specialized production technique
 
 ---
 
+
+
+## ORIGINAL CAPABILITY SCOPE — PRESERVED MASTER CHECKLIST
+
+The framework's initial scope explicitly identified the following capabilities. This checklist is retained as a scope-origin record so that individual items are not lost merely because the catalogue groups them under broader capability names. The detailed catalogue in Part III remains authoritative for capability grouping and classification.
+
+| Capability | Contribution / intended use |
+|---|---|
+| Teleprompter operation | Helps presenters deliver narration or dialogue accurately and naturally |
+| Voice recording | Captures clean, consistent narration |
+| Vocal processing / pitch correction (including auto-tune where appropriate) | Corrects pitch where appropriate; not normally necessary for documentary narration |
+| Noise reduction | Removes unwanted background noise |
+| Voice enhancement | Improves speech clarity, presence and intelligibility |
+| Equalization (EQ) | Balances vocal frequencies |
+| Compression | Controls variations in speaking volume |
+| De-essing | Reduces harsh sibilant sounds |
+| Breath and mouth-noise control | Improves narration quality |
+| Audio synchronization | Aligns recorded sound with video |
+| Lip synchronization | Matches visible speech to the speaker's audio |
+| Captioning and subtitles | Makes content accessible and easier to follow |
+| Dubbing and voice replacement | Produces alternative language or narration versions |
+| Screen recording | Captures software demonstrations and instructional material |
+| Presentation recording | Captures slides, demonstrations and speaker delivery |
+| Lighting | Controls visibility, mood and visual quality |
+| Camera operation | Controls framing, exposure, focus and movement |
+| Composition | Organizes visual elements within the frame |
+| Green-screen / chroma key | Separates subjects from backgrounds |
+| Stabilization | Reduces unwanted camera movement |
+| Colour correction | Fixes exposure, white balance and colour inconsistencies |
+| Colour grading | Establishes a consistent visual atmosphere |
+| Motion graphics | Animates text, diagrams and visual explanations |
+| Sound design | Creates atmosphere and communicates actions through sound |
+| Music composition and selection | Supports emotion, pacing and storytelling |
+| Visual effects (VFX) | Creates or modifies visual elements |
+| Animation | Explains ideas through moving illustrations and models |
+| 3D visualization | Represents complex objects, spaces and systems |
+| Data visualization | Communicates statistics, economic data and trends |
+| Map visualization | Explains geographical relationships and movement |
+| Thumbnail design | Helps communicate the subject and attract viewers |
+| Video packaging | Combines title, thumbnail, description and positioning |
+| Publishing and distribution | Delivers content to the intended platforms |
+| Performance analysis | Evaluates audience retention, engagement and content performance |
+
+This list is a completeness cross-check, not a second capability catalogue. A listed capability may be represented by a more specific or broader entry in Part III. Do not infer that every item is required for every production.
+
+The original multi-file folder tree proposed during early planning is not a requirement for the final operating artifact. The later requirement is one self-contained master document that a user can paste into an LLM. Repository source files and the consolidation register may support traceability, but they are not prerequisites for using the master.
+
 ## MASTER CONTENTS AND AUTHORITATIVE SECTION OWNERSHIP
 
 | Part | Subject | Authoritative responsibility |
@@ -4163,3 +4210,80 @@ A project must use Part V to decide **who does the work, what task they perform,
 - Detailed QA, defect severity, quality decisions, delivery acceptance and post-production evaluation remain in Part VIII.
 - If a sentence appears in both lifecycle and execution contexts, retain the stage-level rule in Part II and the operational steps/record fields in Part V. Preserve any unique requirement from either source.
 
+
+
+## CROSS-DOCUMENT INTERFACE CONTRACTS — REMAINING OVERLAPS
+
+These contracts resolve ownership and workflow interfaces. They do not add new mandatory production stages and do not authorize removal of unique source details.
+
+### A. Part I governance ↔ all operational parts
+
+- Part I owns the framework's governing principles, authority hierarchy, human/LLM/agent governance, documentation/change control and framework-level acceptance.
+- Parts II–VIII define operational requirements within that governance.
+- A production-specific brief or approval cannot silently override a governing safety, rights, permission or authorization rule.
+- When a genuine conflict exists, pause the affected work, identify the exact conflicting instructions and resolve it under Part I's governance/change-control rules. Do not invent a silent precedence exception.
+
+### B. Part VI brief and requirements ↔ Part V execution
+
+**Part VI owns the requirement baseline:**
+- Capturing and preserving the original request and its intended meaning.
+- Defining purpose, audience, audience outcome, central message and content boundaries.
+- Establishing creative direction, delivery, evidence, rights and compliance requirements.
+- The complete and simplified brief templates.
+- Requirement classification: Mandatory, Preferred, Optional, Excluded, Unresolved and Not applicable.
+- Requirement IDs, source/reason, classification, responsible stage/task, verification method and status.
+- Brief validation, approval and controlled brief revisions.
+
+**Part V owns execution against that baseline:**
+- It receives the validated/approved brief as a controlled input.
+- It creates the project record, tasks, dependencies, capability assignments, execution plan and delivery records.
+- It links tasks and outputs to relevant requirement IDs where traceability is needed.
+- It records task-level progress and execution changes.
+
+**Mandatory sequence:** preserve the original request → prepare and validate the brief → resolve or explicitly record unresolved requirements → obtain approval where required → establish the execution baseline → create tasks that implement and verify the requirements.
+
+A change to the central message, audience, scope, duration or delivery requirements may require reassessment of production classification and the execution plan. Part VI owns the requirement/brief change record; Part V owns the resulting task, dependency, asset and downstream execution updates. Preserve prior approved brief versions.
+
+A simplified brief is permitted for a small production, but it must still establish objective, audience, central message and delivery requirements.
+
+### C. Part VII reusable procedures/templates ↔ Parts V and VIII
+
+**Part VII owns the reusable formats and procedure-development rules:**
+- Template A — Stage Execution Procedure.
+- Template B — Capability Execution Procedure.
+- Template C — Executable Task Instruction.
+- Template D — Production Handoff.
+- Template E — Output Quality Check.
+- Human, LLM, autonomous-agent and combined-execution adaptations.
+- Criteria for deciding when a separate procedure is justified.
+- Reuse-before-creating, capability-before-technology, separation of universal and tool-specific instructions, inspectable outputs, documented exceptions, proportionality, version control and validation.
+- Procedure-library organization and procedure validation checklist.
+
+**Part V owns operational use of those formats:** it creates project-specific tasks and records, coordinates assignments, statuses, dependencies, handoffs, revisions and closure. Where Part V contains a task, handoff or quality-record example, it remains useful as an execution explanation; the corresponding Part VII template is the reusable canonical format. Merge unique fields from either source when a project-specific record is prepared.
+
+**Part VIII owns quality policy and release decisions:** Template E supports output inspection but does not replace Part VIII's complete QA procedure, defect severity, quality decisions or final acceptance checklist.
+
+Do not create a separate detailed capability procedure for every catalogue entry automatically. Create one when the Part VII activation criteria justify it. A simple activity may use Template C without a separate procedure. Search and reuse existing procedures before creating another.
+
+### D. Part VIII quality assurance and evaluation ↔ Parts II and V
+
+- Part II defines Stage 9 and its place in the lifecycle, including the stage-level purpose, inputs, deliverable, completion conditions and handoff. It also defines the lifecycle gate map.
+- Part V coordinates the operational QA step, stage gate, issue records, approval routing, delivery record, confirmation, archive and administrative closure.
+- Part VIII owns the three quality-control levels (task, stage and final production), the detailed ten-step QA procedure, inspection criteria, defect classification and handling, quality decision vocabulary, final quality acceptance checklist, final delivery standard, delivery verification, publishing authorization, post-production performance evaluation, evaluation record, continuous improvement and final production closure checklist.
+- Part V's minimum content/visual/audio/accessibility/technical checks are a coordination prompt only; they do not replace Part VIII's detailed inspections.
+- Part II's lifecycle completion conditions do not replace Part VIII's quality decision.
+- A quality pass does not itself authorize publication. Apply Part VIII's publishing authorization and the relevant human approval boundaries.
+- Exporting a file is not proof of delivery. Record actual delivery confirmation under Part V and the delivery requirements in Part VIII.
+- Administrative archiving/project closure is coordinated in Part V; performance evaluation and lessons about audience/content performance are governed by Part VIII. Framework-wide changes based on lessons must still pass Part I's change-control rules.
+
+### E. Preserve distinct decisions and statuses
+
+Do not use one status vocabulary to represent all of the following:
+- Requirement classification (Part VI).
+- Task execution status (Part V).
+- Stage applicability and capability applicability (Part IV, coordinated by Parts II and V).
+- Stage-gate outcome (Parts II and V).
+- Quality decision and defect severity (Part VIII).
+- Brief approval and production authorization (Parts I and VI).
+
+A task may be Completed but its output may not yet be Approved; a stage may be operationally complete but blocked at its gate; a video may pass QA but still await delivery or publishing authorization. Record each decision in its proper system.
