@@ -181,3 +181,28 @@ A finding is worth changing only if it is one of the following:
 Do not reopen an already settled section for stylistic preference, minor wording variation or theoretical improvement. Record non-critical suggestions for a later optional revision rather than delaying Version 1.0.
 
 **Stopping condition:** Once the preservation audit, material-conflict audit and single practical validation pass are complete, freeze Version 1.0. Further changes must be justified by a real defect, new requirement or demonstrated production lesson and handled through the framework's change-control process.
+
+
+## 11. Remaining overlap audit — completed
+
+The remaining cross-document interfaces have been explicitly reconciled in the master:
+
+- **Part I ↔ Parts II–VIII:** governance and authority.
+- **Part VI ↔ Part V:** approved brief/requirement baseline versus execution management.
+- **Part VII ↔ Parts V and VIII:** canonical reusable templates and procedure-development rules versus operational use and quality policy.
+- **Part VIII ↔ Parts II and V:** detailed quality/release/evaluation authority versus lifecycle placement and execution coordination.
+- **Decision vocabulary:** requirements, task status, stage applicability, gate outcomes, quality decisions, brief approval and publication authorization remain separate.
+
+The original opening scope material was also checked. Its specific capability list and intended contributions have been retained in the master as an explicit capability-scope checklist. The old proposed multi-file documentation tree is identified as superseded by the later requirement for one self-contained master; its underlying intent (modular organization, defined purposes and no unnecessary documents) remains represented by the master structure.
+
+## 12. Final consolidation closeout
+
+The source-to-master audit has now covered the eight original documents and the initial scope material. The master retains the detailed source sections and adds explicit interface contracts so that overlapping responsibilities are coordinated without deleting unique material.
+
+Remaining work is **not another documentation-improvement cycle**. It is limited to:
+1. A final integrity check that the repository's master and register are readable and contain the intended sections.
+2. A practical first-use check when the framework is applied to a real production. Any material defect found may be recorded, but no speculative redesign or stylistic polishing is authorized.
+
+Once the integrity check is complete, treat the framework as **Version 1.0 — ready for practical application**, with the understanding that normal version control applies only to defects demonstrated in actual use, new requirements, or meaningful production lessons.
+
+**Stop condition:** Do not continue consolidating, reorganizing, expanding or polishing the documentation for its own sake. Begin applying the framework to production work.
