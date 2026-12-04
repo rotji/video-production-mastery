@@ -158,3 +158,26 @@ The master must not be declared complete merely because all sections have headin
 ---
 
 *This register is a working control document for the consolidation. It does not replace the final master operating instructions.*
+
+
+## 10. Bounded consolidation and stopping rule
+
+The purpose of consolidation is not to create an endless sequence of rewrites. The work is limited to:
+
+1. **One source-preservation pass:** verify that each original document's unique substantive content appears in the master.
+2. **One overlap and contradiction pass:** resolve only genuine duplication, conflicting instructions, unclear ownership and broken internal references.
+3. **One final validation pass:** check independent usability and test the framework on one real production workflow.
+
+The first focused interface audit is the relationship between Document 2 (lifecycle) and Document 5 (execution). Its ownership boundary is now recorded in the master. The remaining cross-document relationships will be checked against the same ownership rules, not used as a reason to redesign the framework repeatedly.
+
+A finding is worth changing only if it is one of the following:
+- A unique source requirement is missing.
+- Two instructions materially contradict each other.
+- A procedure has no clear owner or cannot be executed.
+- A template omits a field needed to perform or verify its task.
+- An internal reference is broken or points to obsolete document structure.
+- A practical production test exposes a material failure.
+
+Do not reopen an already settled section for stylistic preference, minor wording variation or theoretical improvement. Record non-critical suggestions for a later optional revision rather than delaying Version 1.0.
+
+**Stopping condition:** Once the preservation audit, material-conflict audit and single practical validation pass are complete, freeze Version 1.0. Further changes must be justified by a real defect, new requirement or demonstrated production lesson and handled through the framework's change-control process.
