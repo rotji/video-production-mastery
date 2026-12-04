@@ -4098,3 +4098,68 @@ The following cross-document relationships are intentionally retained as distinc
 The next audit must examine these overlaps in detail, merge any unique fields or requirements into the authoritative location, and verify every source section against this master. Do not remove unique details merely because another section addresses a related subject. Do not issue Version 1.0 until the source-preservation audit, terminology/reference reconciliation, independent usability check and practical production validation have passed.
 
 The original source baseline remains preserved in `intro scope.md`. The [CONSOLIDATION_REGISTER.md](CONSOLIDATION_REGISTER.md) records the preservation rules, ownership model and audit checklist.
+
+
+## PART II ↔ PART V — LIFECYCLE / EXECUTION INTERFACE CONTRACT
+
+This section resolves the boundary between the Master Production Standard (Part II) and the Universal Production Execution Protocol (Part V). It is a clarification of ownership, not a new production stage or an additional procedure.
+
+### 1. Part II owns the production lifecycle
+
+Part II is the authoritative reference for:
+
+- The ten lifecycle stages, their sequence and purpose.
+- Stage-specific objectives, required inputs, applicable activities and procedures.
+- Stage deliverables, completion conditions and stage-to-stage handoffs.
+- The production gate map (G1–G8), including what approval is required before the next permitted phase.
+- The overall rule that production completion requires approved content, completed requirements, passed quality checks, appropriate rights and permissions, approved delivery and the required delivery/publication record.
+
+A project must use Part II to decide **which stage it is in, what that stage is intended to accomplish, and what stage-level result must exist before moving forward**.
+
+### 2. Part V owns execution management inside and across the stages
+
+Part V is the authoritative reference for:
+
+- The production initiation record and central project record.
+- The project-specific selection of applicable stages and capabilities.
+- The execution plan, task creation, task assignment and dependencies.
+- Task statuses and task-level evidence.
+- The operational stage-gate review checklist and handoff record.
+- Revision records and downstream impact assessment.
+- Blocker, risk and exception records and resolution.
+- Parallel task coordination.
+- Detailed asset register fields and version control.
+- Execution authority, approval boundaries and approval records.
+- The operational delivery record, archive and project closure.
+
+A project must use Part V to decide **who does the work, what task they perform, what inputs they need, what output they produce, how progress is recorded, how issues are handled and how the work is handed over**.
+
+### 3. How the overlapping provisions work together
+
+| Shared subject | Part II contribution | Part V contribution | Detailed authority |
+|---|---|---|---|
+| Stage gates | Defines lifecycle gates G1–G8, the approval condition and the next permitted phase | Defines the operational checks, evidence, handoff record and gate outcome | Part II for gate map; Part V for execution and records |
+| Revisions | Establishes that production can move backward to the responsible stage and that affected work must be rechecked | Defines revision IDs, required record fields, impact assessment, version preservation and task reopening | Part V for revision procedure; Part II for lifecycle consequence |
+| Assets and files | Establishes asset governance principles and distinguishes source, working, approved, review, final and archived materials | Defines the asset register, traceability fields, naming convention and version-control actions | Part V for operational register and control |
+| Quality assurance | Defines Stage 9's purpose, required inputs, procedures, output, completion conditions and handoff | Coordinates the final QA step and lists minimum execution checks | Part VIII for the complete inspection standard; Part V for workflow coordination |
+| Completion and delivery | Defines the lifecycle completion rule and required delivery/publication record | Defines authorization, delivery-record fields, confirmation and archival closure | Part VIII for quality/release decision; Part V for delivery execution and archive |
+
+### 4. Mandatory operating sequence
+
+1. Use Part II to identify the relevant lifecycle stage, stage purpose, required inputs, deliverable and completion condition.
+2. Use Part V to create and assign the tasks needed to produce that stage deliverable.
+3. Check task dependencies and obtain the approvals required by the Part II gate map.
+4. Apply the Part V gate checklist and record the handoff, limitations and unresolved issues.
+5. For final quality inspection, apply the detailed Part VIII standard; do not treat the minimum Part V checklist as a replacement.
+6. Do not move to a later phase when a required gate has failed. Correct the work, obtain a permitted documented exception, or return it to the responsible stage.
+7. When approved material changes, use Part V's revision procedure and Part II's feedback loop to identify and recheck affected downstream work.
+
+### 5. No duplicate or competing authority
+
+- Part II must not be expanded into a second task-management system.
+- Part V must not redefine the ten stages or create a competing gate map.
+- The brief and requirement definitions remain in Part VI.
+- The reusable templates remain in Part VII; Part V tells the executor when to use them.
+- Detailed QA, defect severity, quality decisions, delivery acceptance and post-production evaluation remain in Part VIII.
+- If a sentence appears in both lifecycle and execution contexts, retain the stage-level rule in Part II and the operational steps/record fields in Part V. Preserve any unique requirement from either source.
+
