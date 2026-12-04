@@ -1,8 +1,8 @@
 # UNIVERSAL VIDEO PRODUCTION FRAMEWORK (UVPF)
 # MASTER OPERATING INSTRUCTIONS — CONSOLIDATED WORKING DRAFT
 
-**Version:** Consolidation draft 0.2  
-**Status:** Working draft — source reconciliation and validation in progress  
+**Version:** 1.0  
+**Status:** Version 1.0 — consolidated and ready for practical application  
 **Scope:** Universal, tool-independent video production  
 **Intended users:** Individual creators, human production teams, LLM assistants, AI agents, specialists and automated systems
 
@@ -4127,11 +4127,11 @@ Performance evaluation may continue after production closure because audience re
 
 ---
 
-## CONSOLIDATION AND VALIDATION STATUS
+## VERSION 1.0 STATUS AND PRACTICAL VALIDATION
 
-**Status: Consolidated working draft — not final or approved.**
+**Status: Version 1.0 — consolidated, source-audited and ready for practical application.**
 
-This revision integrates the eight source standards into one self-contained document. It removes non-operational conversation transitions, progress summaries, repeated framework-title separators and forward-looking “next document” narration. The detailed operating standards, stage procedures, capability catalogue, classifications, examples, execution instructions, templates, checklists and acceptance conditions remain included.
+This Version 1.0 integrates the eight source standards and initial scope material into one self-contained document. The source-preservation and overlap audits have been completed. Non-operational conversation transitions, progress summaries, repeated framework-title separators and obsolete forward-looking document transitions were removed. The detailed operating standards, stage procedures, capability catalogue, classifications, examples, execution instructions, templates, checklists and acceptance conditions remain included. Practical validation now takes place through actual production use; it is not a reason to continue speculative documentation redesign.
 
 The following cross-document relationships are intentionally retained as distinct but coordinated responsibilities:
 
