@@ -1,8 +1,9 @@
 # UNIVERSAL VIDEO PRODUCTION FRAMEWORK (UVPF)
 # MASTER OPERATING INSTRUCTIONS — CONSOLIDATED WORKING DRAFT
 
-**Version:** 1.0  
-**Status:** Version 1.0 — consolidated and ready for practical application  
+**Version:** 1.1  
+**Status:** Version 1.1 — consolidated, with practical visual-asset reuse refinement, ready for application  
+**Revision note (2026-12-15):** Added a cross-scene visual-asset economy method to Stage 03 and Stage 05. This makes existing principles—reuse before rebuilding, capability before tools, cost governance and asset management—more executable without creating a new capability or mandatory production complexity.
 **Scope:** Universal, tool-independent video production  
 **Intended users:** Individual creators, human production teams, LLM assistants, AI agents, specialists and automated systems
 
@@ -656,6 +657,23 @@ Convert approved content into an executable production plan.
 11. Identify dependencies and potential production risks.
 12. Approve the production plan.
 
+### Visual-asset economy and cross-scene reuse
+
+During visual planning, do not assume that every shot or scene requires a unique image or footage clip. Plan the visual coverage required by the story, then determine how a smaller set of suitable assets can serve multiple moments without weakening clarity, accuracy or continuity.
+
+Required planning method:
+
+1. Inventory existing approved project assets and reusable templates before creating new acquisition requests.
+2. Build a scene-to-asset map that records each asset's primary use and any suitable secondary uses across scenes.
+3. Distinguish the role of each visual: use real-world footage for context, people and observable activity; use diagrams, animation or data visualization when the subject is a mechanism, relationship, comparison or quantity; use titles and restrained backgrounds when they communicate the point more clearly.
+4. Identify reusable master graphics—such as balance sheets, process flows, timelines, maps or comparison layouts—that can be reused with controlled changes in labels, values, emphasis or animation.
+5. Where appropriate, create visual variation from an approved source clip through a different crop, framing, scale, playback segment or overlay. Do not use transformations that distort the subject, imply a different event, reduce legibility or create misleading continuity.
+6. Check that reuse remains relevant to the narration at each appearance. Avoid unnecessary repetition, visual fatigue, misleading context or implying that illustrative footage documents the specific event being discussed.
+7. Source or create a new asset only where the existing library cannot communicate the required point to the necessary standard.
+8. Record asset reuse and any scene-specific variants in the asset register or scene-to-asset map.
+
+The scene/shot plan remains the communication plan; it is not a requirement to acquire one unique asset per shot.
+
 ### Deliverable
 
 **Production Plan**, containing the applicable:
@@ -773,6 +791,18 @@ Obtain the visual assets required by the production plan.
 8. Organize and label approved assets.
 9. Record source and usage information.
 10. Submit the approved visual asset package.
+
+### Visual acquisition priority
+
+Select the acquisition method according to the approved visual requirement and the asset library, not according to the novelty of a tool. Unless a production-specific reason justifies another order:
+
+1. Reuse a suitable, approved asset already available in the project.
+2. Reuse or adapt an existing master graphic or footage asset for another scene where it remains accurate and clear.
+3. Source suitable existing footage, images or illustrations with verified usage rights.
+4. Capture or create a new asset when the preceding options do not meet the requirement.
+5. Use paid or credit-consuming generation only when the capability is necessary, lower-cost methods are inadequate, and the applicable approval has been obtained.
+
+Reuse does not waive checks for relevance, context, technical quality, rights, licensing, attribution or asset traceability. Record the source and each important use or derivative in the asset register.
 
 ### Deliverable
 
