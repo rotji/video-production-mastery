@@ -804,6 +804,26 @@ Select the acquisition method according to the approved visual requirement and t
 
 Reuse does not waive checks for relevance, context, technical quality, rights, licensing, attribution or asset traceability. Record the source and each important use or derivative in the asset register.
 
+### Reusable visual-asset library workflow
+
+For productions that benefit from recurring visuals, templates or graphic systems, use the following repeatable workflow. Scale it to the production; do not create a separate library bureaucracy for a one-off asset.
+
+1. **Script-to-visual specification:** derive each visual's communication purpose, scene use, asset type, factual requirements and likely reuse from the current approved script. Distinguish illustrative material from evidence-bearing material.
+2. **Library search:** inspect approved assets and master templates before sourcing or creating. Record reuse, adaptation or the reason a new asset is necessary.
+3. **Batch planning:** group related assets by visual family or production requirement to reduce repeated setup. Create a master/template first when reuse is likely, then make controlled variants.
+4. **Creation or acquisition:** choose an appropriate method only after defining output requirements. Use editable structured sources for diagrams, charts and exact text/figures; do not rely on image-generation systems to render precise accounting entries or data labels.
+5. **Review and approval:** verify communication purpose, factual correctness, visual clarity, technical suitability, provenance, rights, licence, permission and attribution. An asset may be visually approved but not rights-cleared; track these decisions separately.
+6. **Registration and storage:** preserve editable originals and production exports separately where practical. Record stable identity, type, tags, master/variant relationship, uses, source or creation method, rights evidence, source/export locations, technical properties, version, approval and limitations.
+7. **Assembly and learning:** import only the approved version, record actual uses, and retain reusable improvements for later productions.
+
+Suggested lifecycle states are **Candidate → Draft → Needs revision → Approved → In use → Archived**. Rights clearance is a separate status and must not be inferred from visual approval. Use stable identifiers and version revisions; do not silently overwrite approved originals.
+
+### Capability-based tool selection and automation
+
+The production may combine or replace applications as capabilities change. Do not mandate a particular editor, design application, image generator, stock provider, storage service or automation platform. Evaluate available options against required output quality, editability, interoperability, portability, cost and usage limits, rights and privacy, hardware/connectivity, reliability, learning effort and provider lock-in. Prefer existing adequate resources and portable source files; introduce a new tool only to solve a demonstrated requirement.
+
+Automate repeatable clerical work where reliable and proportionate (for example, asset IDs, folder/file naming, metadata checks, export variants, indexing and status reports). Keep human approval for factual meaning, visual interpretation, rights acceptability and final publication. Do not build custom automation before a repeated manual bottleneck is observed. Batch production is a capability to use when it saves time, not a requirement to produce unnecessary assets.
+
 ### Deliverable
 
 **Approved Visual Asset Package**
