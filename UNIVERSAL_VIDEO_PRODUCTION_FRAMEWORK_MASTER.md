@@ -605,6 +605,24 @@ Produce accurate, coherent and production-ready content.
 9. Review language, terminology and factual accuracy.
 10. Obtain content approval.
 
+### Scriptwriting, audience-retention and spoken-language procedure
+
+Apply the following techniques when they serve the approved purpose, audience, format and tone. They are craft options, not mandatory ingredients in every script.
+
+1. **Hook and opening:** establish a relevant question, tension, surprising but supportable fact, concrete situation or clear audience benefit. Make the subject and reason to continue understandable quickly. Do not use a sensational promise the video cannot fulfil.
+2. **Narrative structure:** organize the script into a coherent progression appropriate to the subject—for example, question → context → explanation → evidence/example → implication → conclusion. Use chronological, problem/solution, comparison, investigation or other structures when they fit better.
+3. **Open loops:** introduce a meaningful question or unresolved point that the video will answer later. Record the promised answer and planned payoff in the script or outline. Do not create artificial mystery around information that should be stated immediately.
+4. **Re-hooks:** at suitable section boundaries, renew attention with a consequential question, new piece of evidence, contrast, change of perspective or signpost to the next development. Each re-hook must advance the explanation rather than repeat the opening.
+5. **Clarity and brevity:** use concrete language, explain unfamiliar terms, prefer one main idea per sentence or beat where practical, remove redundant wording and qualify claims accurately. Brevity must not remove necessary context, evidence, caveats or the mechanism needed to understand an explanation.
+6. **Conversational narration:** write for the ear, not only the page. Use natural phrasing, varied sentence length, direct but respectful address where appropriate, and read-aloud review. Avoid forced slang, filler, artificial enthusiasm and language inconsistent with the subject or audience.
+7. **Visual cues:** annotate meaningful visual opportunities alongside the script—such as [SHOW: document], [B-ROLL: activity], [DIAGRAM: process], [ON-SCREEN TEXT: key term] or [PAUSE/EMPHASIS]. Each cue must support, clarify or evidence the spoken point. Identify whether a visual is documentary evidence, illustrative footage or an explanatory graphic.
+8. **Setup and payoff:** ensure important questions, examples, promises and narrative threads introduced earlier receive a clear answer, demonstration or deliberate resolution. Check that each payoff is supported by the content and does not overstate what the evidence proves.
+9. **Call to action (CTA):** when appropriate, give the audience one clear, relevant next step. Match the CTA to the video's purpose and platform; distinguish an educational next step (learn, compare, check a source) from a promotional action (subscribe, share, visit). Do not force a CTA into a video where it weakens the conclusion.
+10. **Script-to-visual handoff:** create a visual beat/coverage list that maps each important spoken passage to its intended footage, graphic, document, on-screen text, or intentional absence of visual change. Flag uncovered passages and visuals that risk contradicting the narration.
+11. **Retention and integrity review:** check that the opening's promise is fulfilled, open loops are resolved, re-hooks add information, the sequence remains understandable, and no device delays essential information merely to manufacture suspense.
+
+For evidence-led educational and documentary work, accuracy and comprehension take priority over retention tricks. A hook may frame a question, but must not imply a false claim; an open loop must not conceal a material qualification; and a payoff must answer the question actually raised.
+
 ### Deliverable
 
 **Verified Content Package**, which may include:
@@ -656,6 +674,20 @@ Convert approved content into an executable production plan.
 10. Establish asset naming, storage and organization rules.
 11. Identify dependencies and potential production risks.
 12. Approve the production plan.
+
+### Script-to-visual coverage and B-roll planning
+
+Use the approved script as the source for a coverage plan. This is a planning method, not a requirement to place footage over every spoken word.
+
+1. Divide narration into meaningful visual beats rather than treating every sentence as a separate shot.
+2. For each beat, specify the communication job: document or evidence, real-world context, process explanation, comparison, emphasis, atmosphere, or deliberate focus on narration.
+3. Identify primary coverage and, where useful, secondary B-roll. B-roll may illustrate context, show a relevant activity, provide a detail or bridge a scene; it must not be presented as proof of an event it does not document.
+4. Record source, rights/permission status, factual relevance, intended in/out points, crop/orientation and any needed labels or disclaimers.
+5. Prefer a purposeful visual hold when the audience needs time to read a document, inspect a chart or understand a mechanism. Avoid changing images merely to keep the screen busy.
+6. Identify narration passages with no suitable coverage and resolve them through a truthful diagram, text treatment, licensed footage, a new capture, or an intentional narrator-led moment.
+7. Check visual continuity and avoid repeated B-roll that creates a false impression of time, place, person or event.
+
+The coverage plan should make the relationship between narration and visuals explicit while preserving the distinction between evidence-bearing footage and illustrative material.
 
 ### Visual-asset economy and cross-scene reuse
 
@@ -883,6 +915,17 @@ Prepare all required audio assets to meet the production's audio requirements.
 9. Export and organize audio deliverables.
 10. Obtain audio approval.
 
+### Music-to-picture synchronization
+
+When music is used, decide whether it should function as a continuous bed, section cue, transition, rhythmic driver or deliberate ending. Synchronization to picture is optional and must serve the edit.
+
+1. Confirm that the selected track is approved for the intended use and that its licence, attribution and platform restrictions are recorded.
+2. Identify meaningful musical phrases, beats, accents, builds, drops and endings where they support the scene.
+3. Align selected cuts, transitions, motion or emphasis to musical events only where doing so improves rhythm or meaning. Do not force every cut onto a beat.
+4. Keep narration intelligible; use appropriate level automation, ducking, pauses or arrangement changes rather than allowing music to compete with speech.
+5. Check the complete sequence at normal playback and on an appropriate listening setup. Confirm that edits feel intentional and that music does not imply an emotion or conclusion that conflicts with the content.
+6. Avoid abrupt musical starts/stops, accidental clipping, unlicensed edits or loops that become distracting. Preserve a natural ending or deliberate fade.
+
 ### Deliverable
 
 **Approved Audio Asset Package**
@@ -945,6 +988,21 @@ Assemble acquired visual and audio assets into a coherent video.
 10. Correct visual inconsistencies.
 11. Apply the approved visual treatment.
 12. Produce an editing review version.
+
+### Editing technique procedure
+
+Select techniques according to the scene's communication purpose. A clean, static edit is often preferable to unnecessary effects.
+
+1. **Pacing and rhythm:** vary shot duration and information density to match the complexity and emotional weight of the material. Allow sufficient screen time for reading, reflection and understanding. Remove dead space that serves no purpose, but retain pauses that support meaning or natural delivery.
+2. **Cuts and jump cuts:** use straight cuts for clear progression and continuity. A jump cut may remove hesitation, repetition or dead time in a single-camera/presenter sequence; check for distracting jumps in body position, background or sound. Where continuity matters, cover the cut with relevant B-roll, a purposeful reframing or another suitable edit—not unrelated footage.
+3. **B-roll placement:** place supporting footage where it clarifies, contextualizes or gives visual relief to the spoken point. Match the visual to the exact claim and time period where possible. Label or otherwise distinguish illustrative footage when viewers could mistake it for documentary evidence.
+4. **Keyframing and motion:** use keyframes to animate properties such as position, scale, rotation, opacity, crop or effect parameters when supported by the editing system. Define the starting state, ending state, timing and easing; keep movement smooth, restrained and purposeful. Do not animate charts, figures or documents in ways that change their meaning or hide important detail.
+5. **Transitions:** default to direct cuts unless a dissolve, fade, wipe or other transition communicates a change in time, place, topic or visual relationship. Keep transition style consistent and avoid decorative transitions that distract from the content.
+6. **Captions and on-screen text:** synchronize accurately, maintain readable size and contrast, respect safe areas, and avoid covering essential faces, documents, charts or interface controls.
+7. **Visual continuity and finishing:** inspect crop, scale, exposure, colour, graphics, masks, compositing and scene-to-scene consistency. Apply colour correction before creative grading where both are needed. Masking and keyframing must preserve edges and avoid visible artifacts.
+8. **Review passes:** review once for narrative and pacing, once for visual coverage and continuity, and once for audio/text synchronization and technical defects. Consolidate revisions and preserve the approved project version.
+
+Do not treat a technique's presence as evidence of quality. The edit succeeds when viewers can follow the story, understand the information and trust the relationship between narration and images.
 
 ### Deliverable
 
@@ -1286,6 +1344,12 @@ Classification does not automatically mean that a capability must be executed ma
 | B12 | Claim and evidence management       | CONDITIONAL    |
 | B13 | Language adaptation and translation | CONDITIONAL    |
 | B14 | Content approval management         | CORE           |
+| B15 | Hook and opening construction        | CONDITIONAL    |
+| B16 | Audience-retention narrative design  | CONDITIONAL    |
+| B17 | Open-loop, re-hook and payoff design  | CONDITIONAL    |
+| B18 | Conversational and concise narration | CONDITIONAL    |
+| B19 | Call-to-action writing                | CONDITIONAL    |
+| B20 | Script-to-visual cue writing          | CONDITIONAL    |
 
 ### C. Pre-production and Planning
 
@@ -1303,6 +1367,8 @@ Classification does not automatically mean that a capability must be executed ma
 | C10 | Asset requirements specification | CORE           |
 | C11 | Production workflow planning     | CORE           |
 | C12 | Production documentation         | CORE           |
+| C13 | Script-to-visual coverage planning | CONDITIONAL   |
+| C14 | B-roll and visual beat planning    | CONDITIONAL   |
 
 ### D. Performance, Presentation and Recording
 
@@ -1371,6 +1437,7 @@ Classification does not automatically mean that a capability must be executed ma
 | F22 | Dubbing and voice replacement            | SPECIALIST     |
 | F23 | Multilingual audio production            | SPECIALIST     |
 | F24 | Audio quality inspection                 | CORE           |
+| F25 | Music-to-picture synchronization          | CONDITIONAL    |
 
 ### G. Video Editing and Visual Construction
 
@@ -1401,6 +1468,10 @@ Classification does not automatically mean that a capability must be executed ma
 | G23 | Background replacement                  | SPECIALIST     |
 | G24 | Video synchronization                   | CONDITIONAL    |
 | G25 | Editing review and revision management  | CORE           |
+| G26 | Jump-cut and continuity editing          | CONDITIONAL    |
+| G27 | B-roll placement and coverage editing    | CONDITIONAL    |
+| G28 | Keyframe animation and motion control    | CONDITIONAL    |
+| G29 | Beat-aware editing and music synchronization | CONDITIONAL |
 
 ### H. Animation and Advanced Visualization
 
@@ -3789,6 +3860,13 @@ Check:
 - Repetition does not unnecessarily weaken the presentation.
 - Pacing allows viewers to understand the information.
 - The conclusion addresses the intended audience outcome.
+- The opening makes a relevant, supportable promise.
+- Any open loops are resolved and any re-hooks advance the story.
+- Setups receive appropriate payoffs.
+- The script is understandable when heard once and is concise without losing necessary context.
+- Narration sounds natural for the intended audience and format.
+- A CTA, if included, is clear, relevant and proportionate.
+- Visual cues and planned coverage support the spoken content without misleading viewers.
 
 ### Step 4 — Inspect visual quality
 
@@ -3802,6 +3880,10 @@ Check:
 - Transitions are appropriate.
 - There are no unintended black frames, missing assets or visual glitches.
 - Important information is not obscured by other elements.
+- B-roll is relevant to the exact narration and is not misleadingly presented as documentary evidence.
+- Jump cuts do not create distracting continuity or audio defects.
+- Keyframed movement is smooth, purposeful and does not obscure or distort information.
+- Transitions and visual effects support rather than interrupt comprehension.
 
 ### Step 5 — Inspect audio quality
 
@@ -3812,7 +3894,8 @@ Check:
 - Background noise is controlled.
 - Audio levels are reasonably consistent.
 - Music does not overpower narration.
-- Sound effects are appropriate.
+- Music changes, accents and cuts are synchronized intentionally where required; not every cut needs to follow a beat.
+- Sound effects are appropriate and do not imply events that are not shown.
 - Audio and visuals are synchronized.
 - The ending does not cut off unexpectedly.
 
@@ -4179,9 +4262,9 @@ Performance evaluation may continue after production closure because audience re
 
 ## VERSION 1.0 STATUS AND PRACTICAL VALIDATION
 
-**Status: Version 1.0 — consolidated, source-audited and ready for practical application.**
+**Status: Version 1.1 — Version 1.0 baseline retained; practical scriptwriting, visual-coverage, editing and audio technique capabilities extended.**
 
-This Version 1.0 integrates the eight source standards and initial scope material into one self-contained document. The source-preservation and overlap audits have been completed. Non-operational conversation transitions, progress summaries, repeated framework-title separators and obsolete forward-looking document transitions were removed. The detailed operating standards, stage procedures, capability catalogue, classifications, examples, execution instructions, templates, checklists and acceptance conditions remain included. Practical validation now takes place through actual production use; it is not a reason to continue speculative documentation redesign.
+Version 1.1 preserves the consolidated Version 1.0 framework and extends its existing authoritative locations with practical procedures for script hooks, narrative structure, open loops, re-hooks, payoffs, concise conversational narration, visual cues, calls to action, B-roll coverage, jump cuts, keyframing, purposeful pacing and music-to-picture synchronization. The capability catalogue and quality-assurance checks have been updated to match. These additions are conditional techniques selected according to the production brief; they do not make every technique mandatory. Practical validation continues through real productions rather than speculative redesign.
 
 The following cross-document relationships are intentionally retained as distinct but coordinated responsibilities:
 
@@ -4192,7 +4275,7 @@ The following cross-document relationships are intentionally retained as distinc
 - Part VIII owns detailed quality assurance and evaluation; Part V coordinates quality gates, delivery workflow and administrative closure.
 - Part I governs the whole framework and takes precedence over operational sections if a genuine conflict is found.
 
-The next audit must examine these overlaps in detail, merge any unique fields or requirements into the authoritative location, and verify every source section against this master. Do not remove unique details merely because another section addresses a related subject. Do not issue Version 1.0 until the source-preservation audit, terminology/reference reconciliation, independent usability check and practical production validation have passed.
+The Version 1.0 source-preservation and overlap audits remain the baseline. This Version 1.1 capability extension does not reopen those completed audits or authorize broad restructuring. Validate the new procedures through actual production use; make further changes only when a demonstrated defect, requirement or production lesson justifies them.
 
 The original source baseline remains preserved in `intro scope.md`. The [CONSOLIDATION_REGISTER.md](CONSOLIDATION_REGISTER.md) records the preservation rules, ownership model and audit checklist.
 
