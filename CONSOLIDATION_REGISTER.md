@@ -206,3 +206,14 @@ Remaining work is **not another documentation-improvement cycle**. It is limited
 Once the integrity check is complete, treat the framework as **Version 1.0 — ready for practical application**, with the understanding that normal version control applies only to defects demonstrated in actual use, new requirements, or meaningful production lessons.
 
 **Stop condition:** Do not continue consolidating, reorganizing, expanding or polishing the documentation for its own sake. Begin applying the framework to production work.
+
+
+## 30 December 2026 — Viewer-orientation principle cross-check
+
+Reviewed the working master framework in `UNIVERSAL_VIDEO_PRODUCTION_FRAMEWORK_MASTER.md`, especially the scriptwriting, audience-retention and spoken-language procedure.
+
+**Finding:** The principle was substantially present in related capabilities—logical narrative structure, open loops, re-hooks, clarity and brevity, conversational narration, setup/payoff, and a requirement that the sequence remain understandable. However, the exact viewer-orientation rule was not stated explicitly enough as a repeatable requirement: explain why a new subject matters, how it connects to the previous point, why it appears now, and what question the next example or section will answer.
+
+**Action:** Added an explicit **Viewer orientation and connective narration** procedure to the scriptwriting section of the working master. It establishes this as a standard while allowing the amount of transition to vary with the audience's needs; it does not require mechanical or repetitive signposting. This addition preserves the existing distinction that craft techniques should be used when appropriate and that comprehension and accuracy take priority over retention tricks.
+
+The master remains a working consolidation document; this update does not change the repository's stated consolidation status or declare the framework complete.
