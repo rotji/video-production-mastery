@@ -621,6 +621,8 @@ Apply the following techniques when they serve the approved purpose, audience, f
 10. **Script-to-visual handoff:** create a visual beat/coverage list that maps each important spoken passage to its intended footage, graphic, document, on-screen text, or intentional absence of visual change. Flag uncovered passages and visuals that risk contradicting the narration.
 11. **Retention and integrity review:** check that the opening's promise is fulfilled, open loops are resolved, re-hooks add information, the sequence remains understandable, and no device delays essential information merely to manufacture suspense.
 
+12. **Viewer orientation and connective narration:** before introducing a new subject, concept, technical term, example or significant change of direction, give viewers the context they need to follow the move. Explain, in natural language and to the depth the moment requires: **why** the next idea matters; **how** it connects to what viewers have just learned; **why** it is being introduced now; and **what question** the next example or section will help answer. Use conversational bridges, brief recaps, definitions or signposts where useful. Do not assume viewers already understand a term or its relevance. The script should feel like one connected explanation or investigation, not a sequence of disconnected sections. Do not mechanically repeat all four points or add unnecessary transitions when the connection is already obvious.
+
 For evidence-led educational and documentary work, accuracy and comprehension take priority over retention tricks. A hook may frame a question, but must not imply a false claim; an open loop must not conceal a material qualification; and a payoff must answer the question actually raised.
 
 ### Deliverable
