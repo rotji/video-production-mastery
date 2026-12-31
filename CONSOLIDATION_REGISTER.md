@@ -217,3 +217,22 @@ Reviewed the working master framework in `UNIVERSAL_VIDEO_PRODUCTION_FRAMEWORK_M
 **Action:** Added an explicit **Viewer orientation and connective narration** procedure to the scriptwriting section of the working master. It establishes this as a standard while allowing the amount of transition to vary with the audience's needs; it does not require mechanical or repetitive signposting. This addition preserves the existing distinction that craft techniques should be used when appropriate and that comprehension and accuracy take priority over retention tricks.
 
 The master remains a working consolidation document; this update does not change the repository's stated consolidation status or declare the framework complete.
+
+
+## 31 December 2026 — Understanding before pace, length or complexity
+
+**User-requested principle:** Apply the Lifeconomist explanation standard across the complete Video Production Mastery framework, so future productions do not rush through subjects or advance to scripting/sections before the underlying idea is clearly understood.
+
+**Decision:** Adopt understanding as a primary quality requirement for educational, instructional and documentary explanations. It takes priority over speed, section count, script length and target runtime. “Classroom-like” means patient, structured, vivid teaching with ordinary language and realistic examples; it does not mean a formal lecture tone, forced repetition or unnecessary detail.
+
+**Master changes:**
+- Added a foundational governance principle: **Understanding Before Pace, Length or Complexity**.
+- Added a subject-understanding and teaching-sequence procedure to Stage 02, covering learning outcomes, concept maps, prerequisites, mechanisms, concrete examples, misconceptions, teach-back testing and resolution of gaps before scripting.
+- Added an explanation/content acceptance check so major concepts cannot be treated as complete merely because they appear in an outline or draft.
+- Added explanation-led visual planning to Stage 03, including stepwise mechanism diagrams and the requirement to explain arrows/symbols in plain language.
+- Strengthened editing guidance so pacing preserves the time needed to read, reflect and understand; target runtime must not force removal of essential explanation.
+- Added an audience-understanding review to Stage 09 QA, including an independent-viewer or written teach-back test and a rework path for comprehension defects.
+
+**Application rule:** Apply these requirements proportionately to the production's audience, subject and format. They do not require every video to use every teaching technique. Research, narration, visuals, editing and QA must all serve the same learning outcome. Do not proceed past a material comprehension gap simply to maintain schedule or section sequence.
+
+**Status:** Framework change recorded as a working-master update. This does not by itself change the repository's consolidation/approval status or declare a new master version approved.
