@@ -292,6 +292,19 @@ Advanced production techniques must be introduced only when they contribute mean
 
 Production knowledge, decisions, procedures and approved changes must be documented so that work can continue independently of the original creator.
 
+### 3.15 Understanding Before Pace, Length or Complexity
+
+For educational, explanatory and documentary productions, audience understanding is a primary quality requirement—not something to sacrifice to meet a preferred runtime, section count, script length or production schedule.
+
+The production team must understand the subject well enough to explain it accurately before deciding how to simplify it. Build the audience's understanding in a deliberate sequence, using plain language, concrete situations, realistic examples, comparisons, demonstrations and visuals where they genuinely help.
+
+Do not rush from one concept to the next merely because an outline contains another section. Do not assume that naming a term, showing a diagram or stating a conclusion means the audience understands it. Explain the mechanism: what happens, who is involved, what each party does, how the parts relate, and why the result matters.
+
+The depth of explanation must be proportionate to the subject and audience. “Classroom-like” means patient, structured teaching and clear demonstrations; it does not require a formal lecture tone, repetitive signposting or unnecessary detail. Preserve documentary storytelling and conversational narration while ensuring the viewer can follow the reasoning.
+
+**Understanding takes priority over speed, section count and target runtime.** Runtime is an outcome of the explanation the subject requires, not a constraint that justifies removing essential context. If an explanation is not yet clear, pause, research, teach through an example, revise the structure or narration, and review again before advancing.
+
+
 ## 4. Governance Hierarchy
 
 All framework documents must follow this hierarchy:
@@ -605,6 +618,22 @@ Produce accurate, coherent and production-ready content.
 9. Review language, terminology and factual accuracy.
 10. Obtain content approval.
 
+### Subject-understanding and teaching-sequence procedure
+
+Before outlining or scripting an educational explanation, establish that the subject is understood well enough to teach accurately. Research completion is not measured by the number of sources collected; it is measured by whether the key mechanisms, distinctions, evidence and limitations can be explained.
+
+1. **Define the learning outcome:** state what the intended viewer should understand or be able to explain by the end of the topic.
+2. **Map the subject:** identify the main idea, necessary concepts, actors, sequence of events, mechanisms, conditions, consequences and important exceptions.
+3. **Establish prerequisites:** identify what a viewer must understand first. Introduce ideas in an order that makes each new idea intelligible from what came before.
+4. **Explain the mechanism:** determine what actually happens, who does what, what changes, why it changes and what follows. Do not substitute labels, jargon, arrows or conclusions for an explanation.
+5. **Find concrete teaching examples:** use realistic scenarios, worked examples, comparisons or demonstrations. Clearly distinguish hypothetical examples from documented real events and sourced data.
+6. **Identify likely misunderstandings:** record terms that are easily confused, common misconceptions, missing context and claims that need qualification.
+7. **Test the explanation:** try to explain the idea in plain language without relying on unexplained specialist terms. Check whether the example genuinely demonstrates the principle and whether a viewer could explain the basic mechanism back in their own words.
+8. **Resolve gaps before scripting:** return to research or subject analysis when the explanation depends on an assumption, unclear mechanism or unverified claim. Do not hide a knowledge gap behind polished narration.
+9. **Approve the teaching sequence:** only after the subject and its logical explanation are clear should the team settle the narrative order and proceed to full narration drafting.
+
+A topic may need several explanation-and-review cycles. Do not move forward simply to keep pace with an outline or schedule.
+
 ### Scriptwriting, audience-retention and spoken-language procedure
 
 Apply the following techniques when they serve the approved purpose, audience, format and tone. They are craft options, not mandatory ingredients in every script.
@@ -635,6 +664,22 @@ For evidence-led educational and documentary work, accuracy and comprehension ta
 - Narrative structure.
 - Supporting information.
 - Unresolved questions and limitations.
+
+### Explanation and content acceptance check
+
+For educational or explanatory content, review each major concept before approving the content package:
+
+- The explanation starts from a question, situation or prerequisite the intended viewer can understand.
+- Unfamiliar terms are defined before they are relied upon.
+- The mechanism or reasoning is explained, not merely named or diagrammed.
+- A suitable example, comparison or demonstration makes the idea concrete where needed.
+- The example is accurate, appropriately qualified and clearly labelled as hypothetical or real.
+- The viewer is told why the concept matters and how it connects to the previous point.
+- Important caveats, conditions and distinctions are not omitted for brevity.
+- The explanation can be followed by a viewer without specialist knowledge assumed by the production.
+- The next concept is introduced only when the current explanation provides the necessary foundation.
+
+If a major concept fails this check, revise the research, teaching sequence or explanation before content approval.
 
 ### Completion conditions
 
@@ -690,6 +735,19 @@ Use the approved script as the source for a coverage plan. This is a planning me
 7. Check visual continuity and avoid repeated B-roll that creates a false impression of time, place, person or event.
 
 The coverage plan should make the relationship between narration and visuals explicit while preserving the distinction between evidence-bearing footage and illustrative material.
+
+### Explanation-led visual planning
+
+For educational content, visual planning must begin with the idea the audience needs to understand—not with a desire to fill the screen or add motion.
+
+1. Identify what the narration is teaching at each major beat: a real situation, a sequence, a relationship, a comparison, a quantity, a document, a decision or a consequence.
+2. Select the visual form that best explains that idea: authentic source material for evidence; real-world footage for context; a labelled diagram for structure or relationships; a worked example for calculations; a timeline for sequence; a comparison for differences; or a restrained text treatment when that is clearest.
+3. Break complex mechanisms into understandable steps. Show the relevant actors and what changes for each one. Avoid compressing several stages into a single unexplained arrow or symbol.
+4. If a diagram uses arrows, symbols or accounting entries, plan accompanying narration or on-screen explanation that states in ordinary language what the diagram means and how the mechanism works.
+5. Keep labels, figures and source extracts readable for long enough to inspect. Do not move on merely to maintain visual pace.
+6. Check that the visual reinforces the exact spoken explanation and does not introduce an assumption, false relationship or unsupported detail.
+
+A visual is successful when it helps the viewer understand the subject, not merely when it looks polished or animated.
 
 ### Visual-asset economy and cross-scene reuse
 
@@ -996,6 +1054,8 @@ Assemble acquired visual and audio assets into a coherent video.
 Select techniques according to the scene's communication purpose. A clean, static edit is often preferable to unnecessary effects.
 
 1. **Pacing and rhythm:** vary shot duration and information density to match the complexity and emotional weight of the material. Allow sufficient screen time for reading, reflection and understanding. Remove dead space that serves no purpose, but retain pauses that support meaning or natural delivery.
+
+   **Comprehension-led pacing rule:** do not cut away from a document, worked example, chart, diagram or important visual before viewers have had a reasonable opportunity to read and understand it. When an explanation is conceptually dense, reduce competing visual movement, allow narration to complete the mechanism, and use pauses or a second explanatory beat where needed. Do not speed up narration or remove essential explanation merely to hit a target runtime. Remove repetition and irrelevant dead time, not the time required to understand.
 2. **Cuts and jump cuts:** use straight cuts for clear progression and continuity. A jump cut may remove hesitation, repetition or dead time in a single-camera/presenter sequence; check for distracting jumps in body position, background or sound. Where continuity matters, cover the cut with relevant B-roll, a purposeful reframing or another suitable edit—not unrelated footage.
 3. **B-roll placement:** place supporting footage where it clarifies, contextualizes or gives visual relief to the spoken point. Match the visual to the exact claim and time period where possible. Label or otherwise distinguish illustrative footage when viewers could mistake it for documentary evidence.
 4. **Keyframing and motion:** use keyframes to animate properties such as position, scale, rotation, opacity, crop or effect parameters when supported by the editing system. Define the starting state, ending state, timing and easing; keep movement smooth, restrained and purposeful. Do not animate charts, figures or documents in ways that change their meaning or hide important detail.
@@ -1113,6 +1173,21 @@ Verify that the completed video meets all production, content, technical and del
 11. Correct defects and repeat affected checks.
 12. Obtain final approval.
 13. Prepare the delivery package.
+
+### Audience-understanding review
+
+For educational, instructional and explanatory productions, final QA must include a comprehension review in addition to factual, editorial and technical checks.
+
+1. Review the video as an intended viewer who has not seen the research notes or production discussions.
+2. Check whether the opening establishes what question is being answered and why it matters.
+3. Check whether each important concept is introduced with enough context and explained before the video depends on it.
+4. Check whether examples genuinely demonstrate the point and whether hypothetical examples are clearly identified.
+5. Check whether diagrams, charts, documents and on-screen terms are explained in plain language and remain readable long enough.
+6. Check whether each transition makes the connection to the previous idea clear without repetitive or mechanical signposting.
+7. After viewing, ask an independent reviewer—or perform a written teach-back test—to explain the central idea and key mechanisms in their own words. Identify where they become confused, what they misunderstand or what context they lack.
+8. If a major misunderstanding or unexplained step appears, classify it as a content/comprehension defect, return the work to the appropriate stage and review the revised version again.
+
+A video does not pass educational QA merely because every planned section is present or the runtime is on target. It passes when the intended audience can follow the explanation at the level promised by the production.
 
 ### Deliverable
 
