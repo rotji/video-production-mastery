@@ -19,3 +19,7 @@ The framework is tool-independent. It establishes purpose, capabilities, standar
 ## Preservation notice
 
 The original source is retained while consolidation is in progress. The consolidation register records the non-negotiable preservation rules and the validation steps. The master must not be described as complete until it has passed the source-preservation and independent-usability checks.
+
+## Current working principle — audience understanding
+
+The working master now explicitly prioritises understanding over speed, section count, script length and target runtime for educational and explanatory productions. It requires subject mastery before scripting, vivid step-by-step explanation, concrete examples, explanation-led visuals, comprehension-led editing and an audience-understanding QA review. See the governance principle and Stage 02, Stage 03 and Stage 09 procedures in the master. This is a recorded working change; the repository's existing consolidation and approval status remains unchanged.
